@@ -1,0 +1,35 @@
+# Three conda environments (create them with the commands below; the list that follows is the first one's packages):
+#   cellpose          01_image_processing (the pipeline; phase 1 needs a GPU)
+#   lin-etal-derive   pipeline/derive (the values of the data files)
+#   lin-etal-figures  figures (the figure pages)
+#
+#     conda create -y -n cellpose -c conda-forge python=3.10.19
+#     conda activate cellpose && pip install -r requirements.txt
+#     conda env create -f pipeline/derive/environment.lock.yml     # lin-etal-derive (exact versions)
+#     conda env create -f environment.lock.yml                     # lin-etal-figures (exact versions; environment.yml = its readable form)
+#
+# The figures use Arial. It is licensed and not included: see environment.yml (conda install -c conda-forge mscorefonts,
+# then export LIN_FONT_DIR="$CONDA_PREFIX/fonts").
+
+# --- cellpose (the versions the pipeline ran with) ---
+cellpose==4.0.8
+torch==2.10.0         # the CUDA 12.8 build: torch.__version__ must print 2.10.0+cu128 (its own cuDNN 9.10.2); for phase 1
+                      # put the CUDA 12.6.0 toolkit's libraries first on LD_LIBRARY_PATH
+numpy==2.2.6
+scipy==1.14.1
+numba==0.64.0         # 03_measurements/nucleus_stacking
+scikit-image==0.25.2
+pandas==2.3.3
+pyarrow==24.0.0       # parquet engine of the per-cell tables
+tifffile==2025.5.10
+imagecodecs==2025.3.30
+fastremap==1.17.7
+matplotlib==3.10.9    # QC plots
+pillow==12.1.1
+tqdm==4.67.3
+natsort==8.4.0
+roifile==2025.12.12
+# for the movies
+imageio-ffmpeg==0.6.0
+opencv-python-headless==4.13.0.92
+pymupdf==1.28.0

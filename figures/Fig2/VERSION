@@ -1,0 +1,4 @@
+figure        Fig2
+page_svg_md5  3183ab88a64a897c6d1153fd93df573f
+published_md5 0383852e2d39c1481ce11294b6b00e08: the paper's page with the figure's title and the panels 13.2 pt lower. Data S2 keeps 6 digits, so lines lie up to 0.001 pt from their places there
+arial         Arial 2.82 (conda-forge mscorefonts 0.0.1: arial.ttf md5 f11c0317db527bdd80fa0afa04703441, arialbd.ttf 34cd8fd9e4fae9f075d4c9a2c971d065, ariali.ttf 25633f73d92a0646e733e50cf2cc3b07, arialbi.ttf a2b3bcdb39097b6aed17a766652b92b2) and Arial 5.01 (Arial.ttf md5 07d53b5b4d43b671764d7075be494019, Arial Bold.ttf 142301adf4e0699237f9e11a77761d0d, Arial Italic.ttf fc5a615cbac741096cb2f74d2551184e, Arial Bold Italic.ttf f04bc834e3de7d027aaae44396cbcf2a): same bytes

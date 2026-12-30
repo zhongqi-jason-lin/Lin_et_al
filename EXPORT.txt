@@ -1,0 +1,15 @@
+Not in this repository: the microscopy images of the figures, their masks and some drawings.
+They are available on request.
+  figures/Fig1/images/ (4 files)
+  figures/Fig2/images/ (10 files)
+  figures/Fig3/images/ (15 files)
+  figures/Fig4/images/ (8 files)
+  figures/Fig5/images/ (9 files)
+  figures/S3/images/ (10 files)
+  figures/S4/images/ (9 files)
+  figures/S5/images/ (1 file)
+  figures/Fig1/drawings/Fig1A_drawing.svg
+  figures/Fig1/drawings/Fig1B_drawing.svg
+  figures/Fig1/drawings/Fig1F_drawing.svg
+  figures/Fig2/drawings/Fig2G_drawing.svg
+  figures/Fig6/drawings/Fig6_drawing.svg

@@ -1,0 +1,24 @@
+{
+ "HRAS mouse 4": [
+  {"field": "ROI1", "visits": ["D3"], "phase": 1, "pass": "CHANNEL_GUARD=0"},
+  {"field": "ROI2", "visits": ["D3"], "phase": 1, "pass": "CHANNEL_GUARD=0"}
+ ],
+ "K10MS2 mouse 1": [
+  {"field": "ROI3", "visits": ["168h"], "phase": 2, "pass": "--force_transforms_json run_settings/force_transforms/K10MS2_mouse_1.json"}
+ ],
+ "ECAD mouse 7": [
+  {"field": "ROI2", "visits": ["day 17"], "phase": 1, "pass": "CHANNEL_GUARD=0"},
+  {"field": "ROI3", "visits": ["day 3"], "phase": 1, "pass": "CHANNEL_GUARD=0"},
+  {"field": "ROI3", "visits": ["day 17"], "phase": 1, "pass": "CHANNEL_GUARD=0"}
+ ],
+ "ECAD mouse 8": [
+  {"field": "ROI1", "visits": ["day 17"], "phase": 1, "pass": "CHANNEL_GUARD=0"},
+  {"field": "ROI3", "visits": ["day 17"], "phase": 1, "pass": "CHANNEL_GUARD=0"}
+ ],
+ "ECAD mouse 16": [
+  {"field": "field1", "visits": ["0h", "4h", "12h", "24h", "2weeks"], "phase": 2, "pass": "--force_transforms_json run_settings/force_transforms/ECAD_mouse_16.json"}
+ ],
+ "K10MS2 mouse 4": [
+  {"field": "movie", "visits": ["(movie)"], "phase": 1, "pass": "CHANNEL_GUARD=0"}
+ ]
+}

@@ -1,0 +1,26 @@
+# The environment the figures are drawn in. environment.lock.yml has the exact version of every package.
+# Arial is licensed and not included: conda install -c conda-forge mscorefonts  and  export LIN_FONT_DIR="$CONDA_PREFIX/fonts"
+# Create:  conda env create -f environment.yml   (or: mamba env create -f environment.yml)
+name: lin-etal-figures
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10.19
+  - numpy=2.2.6
+  - matplotlib-base=3.10.9
+  - pillow=12.1.1
+  - fonttools=4.61.1
+  - librsvg>=2.50
+  - pip
+  - pip:
+      - pandas==2.3.3
+      - openpyxl==3.1.5
+      - scipy==1.14.1
+      - pymupdf==1.28.0
+      - scikit-image==0.25.2
+      - scikit-learn==1.7.2
+      - tifffile==2025.5.10
+      - seaborn==0.13.2
+      - statsmodels==0.14.6
+      - pytest==9.0.3
